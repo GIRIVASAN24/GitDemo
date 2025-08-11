@@ -1,1 +1,1 @@
-This file is in GitNewBranch
+This is a change in GitNewBranch
