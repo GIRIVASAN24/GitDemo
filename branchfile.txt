@@ -1,1 +1,1 @@
-This is a change in GitNewBranch
+This is GitNewBranch content
